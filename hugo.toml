@@ -65,7 +65,7 @@ ignoreErrors = ["additional-script-loading-error"]
     nowIntroPrefix = "最近更新："
     nowDate = "2026-12-01"
     now = [
-      "显卡从3070升级到9070xt舒服了",
+      "CPU从5600X升级到5950X，再战5年！",
       "《白宫谋杀案》好看，一出好情景剧，剪辑有特色"
     ]
 
