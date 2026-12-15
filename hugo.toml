@@ -63,10 +63,10 @@ ignoreErrors = ["additional-script-loading-error"]
 
     nowLabel = "近况"
     nowIntroPrefix = "最近更新："
-    nowDate = "2026-12-01"
+    nowDate = "2026-12-15"
     now = [
       "CPU从5600X升级到5950X，再战5年！",
-      "《白宫谋杀案》好看，一出好情景剧，剪辑有特色"
+      "OpenAI新出的skydive太强了，都不敢想以后打游戏会有多丝滑"
     ]
 
   [params.home]
