@@ -65,7 +65,7 @@ ignoreErrors = ["additional-script-loading-error"]
     nowIntroPrefix = "最近更新："
     nowDate = "2026-12-15"
     now = [
-      "CPU从5600X升级到5950X，再战5年！",
+      "AI是IT界的3D打印机",
       "OpenAI新出的skydive太强了，都不敢想以后打游戏会有多丝滑"
     ]
 
