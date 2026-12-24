@@ -11,7 +11,7 @@
 
   <ul class="now-list">
     {{ range . }}
-    <li>{{ . }}</li>
+    <li>{{ . | markdownify }}</li>
     {{ end }}
   </ul>
 </section>
