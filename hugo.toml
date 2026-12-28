@@ -63,10 +63,10 @@ ignoreErrors = ["additional-script-loading-error"]
 
     nowLabel = "近况"
     nowIntroPrefix = "最近更新："
-    nowDate = "2026-12-24"
+    nowDate = "2026-12-28"
     now = [
       "看到PP做的[天府GTA](https://pangruitao.com/post/6394)，有点好玩",
-      "OpenAI新出的skydive太强了，都不敢想以后打游戏会有多丝滑"
+      "正在探索Torn City"
     ]
 
   [params.home]
