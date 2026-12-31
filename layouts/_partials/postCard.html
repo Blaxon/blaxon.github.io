@@ -10,12 +10,6 @@
         <h4 class="post-item-title">
             <a href="{{ $page.RelPermalink }}">{{ $page.Title }}</a>
         </h4>
-
-        {{ if not $expand }}
-        {{ with $page.Params.description }}
-        <p class="post-item-desc">{{ . }}</p>
-        {{ end }}
-        {{ end }}
     </div>
 
     {{/* format date string to create an ISO 8601 string */}}

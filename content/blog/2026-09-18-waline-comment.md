@@ -2,6 +2,7 @@
 title: "评论区搬家：从 Giscus 换成 Waline"
 date: 2026-09-18T00:00:00+08:00
 draft: false
+description: "博客评论系统从 Giscus 迁移到 Waline 的过程：选型思路，以及基于 Cloudflare Workers + D1 的部署步骤。"
 category: "技能学习"
 ---
 

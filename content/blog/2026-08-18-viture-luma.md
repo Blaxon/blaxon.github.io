@@ -2,6 +2,7 @@
 title: "AR眼镜——未来还在路上"
 date: 2026-08-18T18:25:00+08:00
 draft: false
+description: "Viture Luma AR 眼镜首月体验，并梳理 AI 眼镜与 AR 眼镜的区别、0DOF/3DOF/6DOF 概念和行业现状。"
 category: "体验评测"
 ---
 

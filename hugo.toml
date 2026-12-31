@@ -45,11 +45,16 @@ ignoreErrors = ["additional-script-loading-error"]
   dateFormat = "2006年01月02日"
   rssFeedDescription = "summary"
 
+  # default social-share / JSON-LD image (absolute URL is built via absURL)
+  ogimage = "images/og-default.png"
+
   # loaded on every page, before </body> — see assets/js/custom.js
   additionalScripts = ["js/custom.js"]
 
   [params.author]
     name = "XanderHang"
+    url = "https://xanderhang.com/about/"
+    sameAs = ["https://github.com/Blaxon"]
 
   [params.webmanifest]
     theme_color = "#2563eb"

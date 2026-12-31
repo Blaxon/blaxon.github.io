@@ -2,6 +2,7 @@
 title: "Apple Watch 7 廉颇老矣"
 date: 2026-09-22T00:00:00+08:00
 draft: false
+description: "用了五年的 Apple Watch 7 电池告急，回顾常用功能，并权衡换电池还是换新表。"
 category: "使用体验"
 ---
 
