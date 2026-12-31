@@ -20,3 +20,23 @@
     <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
   {{ end }}
 {{ end }}
+
+{{/* Site entity: WebSite JSON-LD on the homepage only. The Person is just a
+     reference (@id) — its full definition lives on /about/. */}}
+{{ if .IsHome }}
+  {{ with .Site.Params.author }}
+    {{ $personID := printf "%s#person" .url }}
+    {{ $site := dict
+        "@type" "WebSite"
+        "@id" (printf "%s#website" $.Site.Home.Permalink)
+        "url" $.Site.Home.Permalink
+        "name" $.Site.Title
+        "description" $.Site.Params.description
+        "inLanguage" "zh-CN"
+        "publisher" (dict "@id" $personID)
+    }}
+    {{ $person := dict "@type" "Person" "@id" $personID "name" .name "url" .url }}
+    {{ $ld := dict "@context" "https://schema.org" "@graph" (slice $site $person) }}
+    <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+  {{ end }}
+{{ end }}
