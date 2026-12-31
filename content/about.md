@@ -4,15 +4,9 @@ subtitle: "QA Engineer | Gamer | Open Source Enthusiast"
 layout: "about"
 ---
 
-这是一个爱吃米粉的博主搭设的个人博客站点。  
+我是 XanderHang，一名生活在新加坡的 IT 从业者。这里记录我在 AI、技术与生活上的思考和体验。
 
-初衷是为了保护自己的数据，不想被大厂 APP 绑架，最终失去对自己数据的控制。
-
-在这里我可以自由发挥，不用担心内容审核，表达形式限制和点赞焦虑。
-
-我会记录些生活的思考和事物的体验。
-
-📍 湖南生人 金牛座 生活在新加坡 有一位爱我的老婆
+📍 湖南生人 金牛座 有一位爱我的老婆
 
 <p style="margin-bottom:0.5rem;">请我喝咖啡❤️ Buy Me A Coffee!</p>
 <div class="about-alt-qr-row" style="display:flex; gap:1.5rem; flex-wrap:wrap; margin-top:0;">

@@ -34,7 +34,7 @@
     <meta property="article:section" content="{{ . }}" />
     {{ end }}
 
-    {{ $author := dict "@type" "Person" "name" (.Site.Params.author.name | default .Site.Title) }}
+    {{ $author := dict "@type" "Person" "@id" (printf "%s#person" (.Site.Params.author.url | default .Site.Home.Permalink)) "name" (.Site.Params.author.name | default .Site.Title) }}
     {{ with .Site.Params.author.url }}{{ $author = merge $author (dict "url" .) }}{{ end }}
     {{ with .Site.Params.author.sameAs }}{{ $author = merge $author (dict "sameAs" .) }}{{ end }}
 

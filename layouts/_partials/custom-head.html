@@ -1,3 +1,22 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Long+Cang&family=Libre+Baskerville:wght@400;700&family=Noto+Serif+SC:wght@400;700&display=swap" rel="stylesheet">
+
+{{/* Author entity: ProfilePage + Person JSON-LD, only on /about/.
+     The @id matches the author @id used in meta/post.html. */}}
+{{ if and .IsPage (eq .RelPermalink "/about/") }}
+  {{ with .Site.Params.author }}
+    {{ $person := dict
+        "@type" "Person"
+        "@id" (printf "%s#person" .url)
+        "name" .name
+        "url" $.Site.Home.Permalink
+        "description" .description
+        "image" ($.Site.Params.ogimage | absURL)
+        "address" (dict "@type" "PostalAddress" "addressCountry" .country "addressLocality" .locality)
+        "sameAs" .sameAs
+    }}
+    {{ $ld := dict "@context" "https://schema.org" "@type" "ProfilePage" "inLanguage" "zh-CN" "url" $.Permalink "name" $.Title "mainEntity" $person }}
+    <script type="application/ld+json">{{ $ld | jsonify | safeJS }}</script>
+  {{ end }}
+{{ end }}
