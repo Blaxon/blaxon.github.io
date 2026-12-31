@@ -2,6 +2,7 @@
 title: 联网搜索五家 AI 哪家强
 date: '2026-10-18T00:00:00+08:00'
 draft: false
+description: "以成都旅行攻略为场景，实测并对比五家 AI 平台的联网搜索回答表现。"
 category: 使用体验
 ---
 

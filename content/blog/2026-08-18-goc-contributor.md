@@ -2,6 +2,7 @@
 title: "开源项目初体验-GOC"
 date: 2026-08-18T00:00:00+08:00
 draft: false
+description: "记录向七牛开源项目 GOC 贡献代码的经历：Golang 代码覆盖率插桩原理，以及 QA 视角下为何需要它。"
 category: "技能学习"
 ---
 记录我贡献的第一个开源项目

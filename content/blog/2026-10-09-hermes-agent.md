@@ -2,6 +2,7 @@
 title: "Hermes Agent 初体验"
 date: 2026-10-09T00:00:00+08:00
 draft: false
+description: "Hermes Agent 初体验：一个主打自主学习与自进化的开源个人智能体，用 Docker、Cloudflare Tunnel 和 Telegram 部署。"
 category: "使用体验"
 ---
 
